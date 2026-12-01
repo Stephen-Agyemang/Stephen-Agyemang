@@ -22,11 +22,11 @@ I'm a Computer Science student and Honor Scholar at DePauw University. I'm inter
 
 - **Backend systems:** REST APIs, service architecture, and persistent data
 - **Cloud and infrastructure:** containerized applications, deployment, and Kubernetes
-- **Applied AI:** building products around language models, voice interfaces, and useful automation
+- **Applied AI:** building products around language models and useful automation
 
 ## Selected projects
 
-- **[MoNiCa.Ai](https://github.com/Stephen-Agyemang/MoNiCa.Ai)** — Real-time voice-AI interviewer built around FastAPI, LiveKit/WebRTC, and a streaming speech and language-model pipeline, with AWS infrastructure.
+- **[FridgeJam](https://github.com/Stephen-Agyemang/FridgeJam)** — Full-stack app that turns leftover ingredients into personalized recipes, with meal planning, nutrition tracking, and shopping-list features.
 - **[Zork v2](https://github.com/Stephen-Agyemang/Zork-v2)** — Full-stack text adventure with a Spring Boot REST API, React client, concurrent game sessions, and a PostgreSQL leaderboard.
 - **[FinTracker](https://github.com/Stephen-Agyemang/FinTracker)** — Personal-finance app combining a FastAPI backend, bank-data integration, subscription detection, and an AI advisor.
 
