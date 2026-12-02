@@ -1,38 +1,23 @@
 <svg width="100%" height="190" viewBox="0 0 900 190" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0B1220"/>
-      <stop offset="1" stop-color="#101B2B"/>
-    </linearGradient>
-    <clipPath id="bannerClip">
-      <rect width="900" height="190" rx="12"/>
-    </clipPath>
-  </defs>
+  <rect width="900" height="190" fill="#F7F8FA"/>
+  <path d="M48 30H852M48 160H852" stroke="#D7DCE3" stroke-width="1"/>
+  <rect x="48" y="48" width="4" height="98" fill="#147D75"/>
 
-  <rect width="900" height="190" rx="12" fill="url(#background)"/>
-  <g clip-path="url(#bannerClip)" opacity="0.16" stroke="#34445A" stroke-width="1">
-    <path d="M0 42H900M0 82H900M0 122H900M0 162H900"/>
-    <path d="M42 0V190M82 0V190M122 0V190M162 0V190M202 0V190M242 0V190M282 0V190M322 0V190M362 0V190M402 0V190M442 0V190M482 0V190M522 0V190M562 0V190M602 0V190M642 0V190M682 0V190M722 0V190M762 0V190M802 0V190M842 0V190M882 0V190"/>
-  </g>
-  <rect x="1" y="1" width="898" height="188" rx="11" fill="none" stroke="#263449"/>
-  <rect x="32" y="34" width="3" height="122" rx="1.5" fill="#55D6BE"/>
+  <text x="68" y="61" fill="#147D75" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600" letter-spacing="1.5">DEPAUW UNIVERSITY  /  COMPUTER SCIENCE</text>
+  <text x="66" y="108" fill="#17212B" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" letter-spacing="-1.2">Stephen Agyemang</text>
+  <text x="68" y="137" fill="#52606D" font-family="Arial, Helvetica, sans-serif" font-size="14">Interested in building reliable software.</text>
 
-  <text x="56" y="58" fill="#55D6BE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.3">COMPUTER SCIENCE / DEPAUW UNIVERSITY</text>
-  <text x="54" y="105" fill="#F1F5F9" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.8">Stephen Agyemang</text>
-  <path d="M56 122H474" stroke="#334155"/>
-  <text x="56" y="148" fill="#A9B7C8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Backend systems  <tspan fill="#55D6BE">/</tspan>  Cloud  <tspan fill="#55D6BE">/</tspan>  Applied AI</text>
+  <path d="M584 47V145" stroke="#D7DCE3" stroke-width="1"/>
+  <text x="617" y="59" fill="#687583" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600" letter-spacing="1.4">AREAS OF INTEREST</text>
 
-  <rect x="530" y="30" width="336" height="130" rx="7" fill="#0A111C" stroke="#2A394E"/>
-  <path d="M530 62H866" stroke="#2A394E"/>
-  <text x="550" y="51" fill="#91A0B2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">interests.ts</text>
-  <text x="550" y="87" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">01</text>
-  <text x="579" y="87" fill="#C792EA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">const</text>
-  <text x="618" y="87" fill="#82AAFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">interests</text>
-  <text x="679" y="87" fill="#D6DEEB" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">= [</text>
-  <text x="550" y="109" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">02</text>
-  <text x="579" y="109" fill="#C3E88D" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">"backend systems",</text>
-  <text x="550" y="131" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">03</text>
-  <text x="579" y="131" fill="#C3E88D" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">"cloud infrastructure",</text>
-  <text x="550" y="153" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">04</text>
-  <text x="579" y="153" fill="#C3E88D" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">"applied AI" ]</text>
+  <text x="617" y="88" fill="#147D75" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">01</text>
+  <text x="649" y="88" fill="#17212B" font-family="Arial, Helvetica, sans-serif" font-size="14">Backend engineering</text>
+  <path d="M617 98H852" stroke="#E1E5EA"/>
+
+  <text x="617" y="118" fill="#147D75" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">02</text>
+  <text x="649" y="118" fill="#17212B" font-family="Arial, Helvetica, sans-serif" font-size="14">Cloud systems</text>
+  <path d="M617 128H852" stroke="#E1E5EA"/>
+
+  <text x="617" y="148" fill="#147D75" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">03</text>
+  <text x="649" y="148" fill="#17212B" font-family="Arial, Helvetica, sans-serif" font-size="14">Applied AI</text>
 </svg>
