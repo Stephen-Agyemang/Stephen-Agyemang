@@ -34,4 +34,4 @@ I'm a Computer Science student and Honor Scholar at DePauw University. I'm inter
 
 ## Campus and community
 
-Tech and Design Lead with Google Developer Groups on Campus. Bonner Scholar and member of DePauw's Honor Program.
+Tech and Design Lead with Google Developer Groups on Campus. Honor & Bonner Scholar at DePauw.
