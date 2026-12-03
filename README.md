@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>Computer Science @ DePauw University</strong><br />
-  Backend Engineering · Cloud Systems · Applied AI
+  Backend Engineering · AI Research · Applied AI
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 ## About
 
-I'm a Computer Science student and Honor Scholar at DePauw University. I'm interested in the engineering behind dependable backend services, cloud infrastructure, and practical AI systems. I use projects to connect what I'm learning in computer science with software people can interact with.
+I'm a Computer Science student and Honor Scholar at DePauw University. I'm interested in the engineering behind dependable backend services, cloud infrastructure, practical AI systems, and maching learning models that can actually make a difference. I use projects to connect what I'm learning in computer science with software people can interact with.
 
 ## Engineering focus
 
