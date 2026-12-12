@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <a href="[https://linkedin.com/in/stephen-agyeman](https://www.linkedin.com/in/stephagyemang/)g">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/stephagyemang/">LinkedIn</a> ·
   <a href="https://stephenagyemang.com">Portfolio</a> ·
-  <a href="[https://github.com/Stephen-Agyemang?tab=repositories](https://github.com/Stephen-Agyemang)">Repositories</a> ·
+  <a href="https://github.com/Stephen-Agyemang">Repositories</a> ·
   <a href="stephenagyemang2580@gmail.com">Email</a>
 </p>
 
