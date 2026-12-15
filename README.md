@@ -14,7 +14,7 @@
   <a href="stephenagyemang2580@gmail.com">Email</a>
 </p>
 
-## About
+## About Me
 
 I'm a Computer Science student and Honor Scholar at DePauw University. I'm interested in the engineering behind dependable backend services, cloud infrastructure, practical AI systems, and maching learning models that can actually make a difference. I use projects to connect what I'm learning in computer science with software people can interact with.
 
