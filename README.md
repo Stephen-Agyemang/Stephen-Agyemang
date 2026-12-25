@@ -27,7 +27,7 @@ I'm a Computer Science student and Honor Scholar at DePauw University. I'm inter
 ## Technology
 
 **Languages**  
-![Java](https://img.shields.io/badge/Java-111827?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-111827?style=flat-square&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript%20(beginner)-111827?style=flat-square&logo=javascript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-111827?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++%20(beginner)-C%2B%2B-111827?style=flat-square&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript%20(beginner)-111827?style=flat-square&logo=javascript&logoColor=white)
 
 **Frameworks and platforms**  
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-111827?style=flat-square&logo=springboot&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-111827?style=flat-square&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-111827?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-111827?style=flat-square&logo=kubernetes&logoColor=white) ![Git](https://img.shields.io/badge/Git-111827?style=flat-square&logo=git&logoColor=white)
